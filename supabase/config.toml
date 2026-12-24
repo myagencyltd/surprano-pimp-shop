@@ -1,0 +1,6 @@
+# Both functions check the caller themselves: checkout checks the customer's sign-in, the webhook checks Paystack's signature.
+[functions.checkout]
+verify_jwt = false
+
+[functions.paystack-webhook]
+verify_jwt = false
